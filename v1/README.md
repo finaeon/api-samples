@@ -1,5 +1,7 @@
 # Finaeon API Scripts
 
+> **OBSOLETE:** v1 is obsolete and is retained only for existing integrations and maintenance. Use [v2](../v2/README.md) for all new development.
+
 Example scripts for requesting data from the [Finaeon API](https://api.finaeon.com) in Python and R.
 
 ## Repository layout
