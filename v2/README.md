@@ -186,7 +186,7 @@ Responses: `200` fundamentals data, `400` invalid request, `401` unauthorized, `
 
 - **API key auth**: send `X-Api-Key` header instead of calling `/login` and passing a `token` in every request body.
 - **Endpoint prefix**: all paths are under `/v2/` (e.g. `/v2/series` instead of `/series`).
-- **No legacy endpoints**: the `GET /api/*.ashx` endpoints are v1 only.
+- **No released legacy endpoints**: v2 does not currently expose the `GET /api/*.ashx` legacy endpoints; they remain v1-only. Legacy endpoint documentation should be added here if and when v2 `.ashx` endpoints are released.
 
 See [../v1/README.md](../v1/README.md) for the v1 documentation.
 
